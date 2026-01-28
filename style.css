@@ -1,0 +1,104 @@
+/* Reset basic spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base typography */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f2f5f7;
+  color: #1f2933;
+  line-height: 1.6; /* Improved readability */
+  font-size: 16px;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+  color: #f8fafc;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+/* Navigation */
+nav a {
+  color: #f8fafc;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main layout */
+main {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Limit text width for readability */
+.content {
+  max-width: 70ch;
+  margin: 0 auto 60px;
+}
+
+/* Headings */
+h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ea580c;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 30px 0;
+  border-radius: 8px;
+}
+
+/* Services section */
+.services {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  flex: 1;
+  min-width: 250px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #0f766e;
+}
+
+/* Footer */
+footer {
+  background-color: #0b3b49;
+  color: #e0f2f1;
+  text-align: center;
+  padding: 30px 20px;
+}
